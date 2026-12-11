@@ -1,6 +1,6 @@
 # SHR EVENTS Website
 
-A responsive event decoration and functions-management website starter for SHR EVENTS.
+A responsive event design and decoration website for SHR EVENTS, located in Katale Lunya. Services include weddings, birthday parties, funerals, graduation parties, anniversaries, baby showers and other events.
 
 ## Included
 - `index.html` — main website with Home, About, Services, Gallery, Packages, Booking and Contact sections.
@@ -18,10 +18,13 @@ Open `config.js` and replace `256700000000` with the SHR EVENTS WhatsApp number 
 
 The booking form opens WhatsApp with the customer’s details. The customer must press Send. A WhatsApp enquiry is not an automatic booking confirmation.
 
-## 3. Add your real business details
+## 3. Business information added
+The website identifies SHR EVENTS as located in Katale Lunya and lists weddings, birthday parties, funerals, graduation parties, anniversaries, baby showers, introduction ceremonies, corporate functions, church functions and other events.
+
+## 4. Add your remaining business details
 Edit the contact details in `index.html` and `config.js`. Replace illustrative stock photographs with SHR EVENTS-owned or properly licensed photographs. Add verified testimonials only with customer permission. Confirm package inclusions and prices before displaying them.
 
-## 4. Database and admin dashboard
+## 5. Database and admin dashboard
 The public site currently does not store bookings in a database. To store and manage bookings:
 1. Create a Supabase project.
 2. Open SQL Editor and run `supabase-schema.sql`.
@@ -32,7 +35,7 @@ The public site currently does not store bookings in a database. To store and ma
 
 `admin.html` is a setup page, not a completed authenticated dashboard. Do not treat it as secure booking management until authentication and admin-only database policies have been implemented.
 
-## 5. Publish with GitHub Pages
+## 6. Publish with GitHub Pages
 1. Create a GitHub repository, e.g. `shr-events`.
 2. Upload all project files and folders to the repository root.
 3. Open repository Settings → Pages.
